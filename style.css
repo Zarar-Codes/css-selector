@@ -1,0 +1,42 @@
+
+/* a) Universal Selector */
+* {
+  color: gray;
+  background-color: lightgray;
+}
+
+/* b) Element Selector */
+h1 {
+  color: darkblue;
+  background-color: lightcyan;
+}
+
+/* c) ID Selector */
+#main-title {
+  color: darkred;
+  background-color: mistyrose;
+}
+
+/* d) Class Selector */
+.nav-link {
+  color: forestgreen;
+  background-color: lightyellow;
+}
+
+/* e) Descendant Selector */
+.color-box p {
+  color: saddlebrown;
+  background-color: lemonchiffon;
+}
+
+/* f) Child Selector */
+.color-box > p {
+  color: goldenrod;
+  background-color: ivory;
+}
+
+/* g) Adjacent Sibling Selector */
+.intro-paragraph + p {
+  color: teal;
+  background-color: lightcyan;
+}
